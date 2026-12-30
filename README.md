@@ -5,7 +5,7 @@ A community-driven platform where people can create, discover, and participate i
 
 ## Live Website
 
-https://social-developments-events.vercel.app/
+
 
 ## Features
 
